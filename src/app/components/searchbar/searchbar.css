@@ -1,0 +1,24 @@
+.cars{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    flex-wrap: wrap;
+
+}
+.card1{
+    margin: 10px;
+    background-color: rgb(187, 187, 211);
+    border-radius: 20px;
+}
+.card2{
+    margin: 10px;
+    background-color: rgb(255, 175, 219);
+    border-radius: 20px;
+}
+
+.styleodd{
+    background-color: chartreuse;
+}
+.styleeven{
+    background-color: rgb(255, 33, 88);
+}

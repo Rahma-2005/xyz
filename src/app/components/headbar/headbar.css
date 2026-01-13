@@ -1,0 +1,12 @@
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 80px;
+    color: blue;
+}
+.headbar{
+    display: flex;
+    justify-content: center;
+    background-color: beige;
+    border-radius: 20px;
+    box-shadow: blue;
+}

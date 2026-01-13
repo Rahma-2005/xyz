@@ -1,0 +1,24 @@
+<form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Choose a variety</label>
+    <input type="text" class="form-control"  #car (input)="affichervoiture(car.value)">
+    <div  class="form-text">Enter a film</div>
+  </div>
+  <button type="submit" class="btn btn-primary" (click)="affichervoiture(car.value)">Search</button>
+</form>
+<div class="cars">
+@for (car of selectedautos; track car.id; let indice=$index; let even=$even ; let odd=$odd) { 
+    
+         <div class="card" style="width: 18rem;" [ngClass]="autocardbody()">
+  <img [src]="car.photo" class="card-img-top" alt="...">
+  <div class="card-body" [ngClass]="{'styleodd':odd , 'styleeven':even}">
+    <h5 class="card-title" [ngClass]="couleur(car)">{{car.brand}}</h5>
+    <p class="card-text">indice : {{indice}}</p>
+    <p class="card-text"> model : {{car.model}}</p>
+    <p class="card-text" > power : {{car.power}}</p>
+    <p class="card-text"  [ngStyle]="{'text-decoration' : 'underline'}"> Availability : {{car.availability}}</p >
+    <a href="#" class="btn btn-primary" (click)="seedetails(car)">See Details</a>
+  </div>
+</div>    
+}
+</div>
